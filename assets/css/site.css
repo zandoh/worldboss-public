@@ -119,6 +119,11 @@ a:hover { color: var(--bone); }
 }
 .brand img { width: 30px; height: 30px; }
 
+/* the mark is pixel art — keep its edges hard at every size */
+.brand img, .embed-author img, .boss-art, .mascot img {
+  image-rendering: pixelated;
+}
+
 .site-nav { margin-left: auto; }
 .site-nav ul {
   display: flex;
