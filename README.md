@@ -1,33 +1,21 @@
-<p align="center">
-  <img src="assets/img/ghost-king.svg" width="96" alt="The Ghost King, worldboss's mascot — a small round ghost wearing a gold crown">
-</p>
+<img src="assets/img/worldboss-mark.png" width="80" alt="The Ghost King, worldboss's mascot: a pixel-art ghost wearing a gold crown">
 
-<h1 align="center">worldboss</h1>
+# worldboss
 
-<p align="center"><em>One boss. One channel. One week.</em></p>
+A weekly world boss for your Discord server. Every Tuesday a boss gets posted
+and pinned in one channel, and all week everyone spends charges on `/attack` —
+one accrues every four hours whether you're online or not — against a single
+shared HP bar. Kill it before the weekly reset and the server gets loot and
+Valor; run out of time and it escapes with the loot. Next week's boss is sized
+by how long this one took to die, so a five-person server and a fifty-person
+server both get a fight that lasts about a week.
 
-A communal raid that lives in a single Discord message. Every Tuesday a boss
-arrives, posted and pinned in one quiet channel. All week, everyone on the
-server spends charges on `/attack` — one accrues every four hours, whether
-you're online or not — and one shared HP bar drops. The kill lands at some
-unplanned 2 a.m. moment, or the boss flees at the weekly reset with the loot.
+Valor buys consumables in the shop and gets gambled away on death rolls in the
+social channel. It can't be bought with real money, and it never cashes out.
 
-Either way, next Tuesday there's a new one. A self-tuning controller sizes it
-from how long this one took to die, so five friends and fifty get the same
-week-long fight.
+This repo is the bot's website: **https://zandoh.github.io/worldboss-public/**
 
-No scheduling. No daily grind. Nothing to buy, ever.
+It also hosts the [privacy policy](https://zandoh.github.io/worldboss-public/privacy.html)
+and [terms of service](https://zandoh.github.io/worldboss-public/terms.html).
 
-**[Visit the site →](https://zandoh.github.io/worldboss-public/)**
-
-<p>
-  <a href="https://zandoh.github.io/worldboss-public/privacy.html">Privacy Policy</a> ·
-  <a href="https://zandoh.github.io/worldboss-public/terms.html">Terms of Service</a>
-</p>
-
----
-
-<sub>worldboss is a hobby project and is not affiliated with Discord Inc.
-The display font is Grenze Gotisch (SIL OFL, see <code>assets/fonts/OFL.txt</code>).
-And for the record: the Ghost King up there is the mascot, not one of the
-twelve bosses. He just works here.</sub>
+(The ghost at the top is the mascot, not one of the bosses.)
