@@ -14,8 +14,3 @@ Valor buys consumables in the shop and gets gambled away on death rolls in the
 social channel. It can't be bought with real money, and it never cashes out.
 
 This repo is the bot's website: **https://zandoh.github.io/worldboss-public/**
-
-It also hosts the [privacy policy](https://zandoh.github.io/worldboss-public/privacy.html)
-and [terms of service](https://zandoh.github.io/worldboss-public/terms.html).
-
-(The ghost at the top is the mascot, not one of the bosses.)
