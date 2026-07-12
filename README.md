@@ -12,5 +12,3 @@ server both get a fight that lasts about a week.
 
 Valor buys consumables in the shop and gets gambled away on death rolls in the
 social channel. It can't be bought with real money, and it never cashes out.
-
-This repo is the bot's website: **https://zandoh.github.io/worldboss-public/**
