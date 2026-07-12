@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>worldboss — a weekly world boss for your Discord server</title>
+  <meta name="description" content="worldboss is a Discord bot that runs an async communal raid: one boss per server, one shared HP bar, one week to bring it down. No scheduling, no lobby, nothing to buy.">
+  <meta name="theme-color" content="#14121f">
+  <meta property="og:title" content="worldboss — a weekly world boss for your Discord server">
+  <meta property="og:description" content="One boss. One channel. One week. An async communal raid for your Discord server.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/ghost-king.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/img/ghost-king.svg" alt="" aria-hidden="true">
+        worldboss
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <ul>
+          <li><a href="#the-week">The week</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="https://github.com/zandoh/worldboss-public">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div>
+          <h1 id="hero-title">worldboss</h1>
+          <p class="tagline">One boss. One channel. One week.</p>
+          <p class="lede">A communal raid that lives in a single Discord message. Everyone
+            on your server chips away at one shared HP bar — on their own schedule —
+            until the boss falls at some unplanned 2 a.m. moment, or flees at the
+            weekly reset.</p>
+          <div class="cta-row">
+            <a class="button primary" href="#the-week">See how a week unfolds</a>
+            <a class="button ghost" href="https://github.com/zandoh/worldboss-public">View on GitHub</a>
+          </div>
+        </div>
+
+        <figure class="channel">
+          <figcaption class="sr-only">A worldboss encounter as it appears in Discord.
+            The Ghost King — our mascot — is standing in as this week's example boss.</figcaption>
+          <div class="channel-bar" aria-hidden="true">#worldboss</div>
+          <article class="embed">
+            <p class="embed-author">
+              <img src="assets/img/ghost-king.svg" alt="" aria-hidden="true">
+              <span>worldboss</span>
+              <span class="app-badge">APP</span>
+              <span>· pinned</span>
+            </p>
+            <div class="embed-title-row">
+              <div>
+                <p class="embed-title">The Ghost King</p>
+                <p class="epithet">“Crowned in a kingdom that no longer exists.”</p>
+              </div>
+              <img class="boss-art" src="assets/img/ghost-king.svg" alt="" aria-hidden="true">
+            </div>
+            <div class="hp-row">
+              <span class="phase">Wounded · enrages Friday</span>
+              <span>HP 61,240 / 98,000</span>
+            </div>
+            <div class="hp-track" aria-hidden="true"><div class="hp-fill"></div></div>
+            <div class="embed-foot">
+              <span>14 fighters</span>
+              <span class="valor">◈ Valor paid on every hit</span>
+              <span>resets Tue 11:00</span>
+            </div>
+          </article>
+          <ol class="log" aria-label="Recent attacks">
+            <li><span class="who">mara</span> used /attack — <span class="dmg">412 damage</span></li>
+            <li><span class="who">dex</span> used /attack ×2 — <span class="dmg">890 damage</span></li>
+            <li><span class="event">The Ghost King is wounded.</span></li>
+          </ol>
+        </figure>
+      </div>
+    </section>
+
+    <section id="the-week" class="section" aria-labelledby="week-title">
+      <div class="wrap">
+        <h2 id="week-title">A week in the life</h2>
+        <p class="kicker">Modeled on the weekly world bosses of classic MMOs: one boss
+          per server, up for the week, rotating at your server's weekly reset.</p>
+        <ol class="week">
+          <li>
+            <span class="day">Tue 11:00</span>
+            <h3>The boss arrives</h3>
+            <p>At the weekly reset a boss is drawn from the bag — twelve at launch, no
+              repeats until you've seen them all. It's posted and pinned as a single
+              embed, sized by how long the last one took to die.</p>
+          </li>
+          <li>
+            <span class="day">All week</span>
+            <h3>Everyone swings</h3>
+            <p>Charges accrue whether you're online or not: one every four hours,
+              banked up to four. Spend them with /attack whenever you're around. The
+              shared HP bar drops, and the art turns from calm to wounded to enraged.</p>
+          </li>
+          <li>
+            <span class="day">Any 2 a.m.</span>
+            <h3>It falls — or flees</h3>
+            <p>Kill it before reset and the server gets a kill card, two loot rolls per
+              fighter, and damage-weighted Valor. If reset arrives first — about one
+              week in five — it escapes with the loot, but every hit still banks Valor.</p>
+          </li>
+          <li>
+            <span class="day">Next Tue</span>
+            <h3>Rest &amp; rotate</h3>
+            <p>The channel rests until the next reset. Spend Valor in the shop, gamble
+              it in the tavern, and brace yourself: killing early makes next week's
+              boss bigger.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 id="features-title">Built for group chats, not raid nights</h2>
+        <p class="kicker">No scheduling, no lobby, no daily grind. worldboss is designed
+          around the way friend servers actually behave.</p>
+        <ul class="features">
+          <li>
+            <h3>Charges, not cooldowns</h3>
+            <p>One charge every four hours, banked up to four. Sixteen hours away costs
+              you nothing — the person with a job doesn't lose to the person with a
+              phone alarm.</p>
+          </li>
+          <li>
+            <h3>A boss that sizes itself</h3>
+            <p>A self-tuning controller reads one number — how long the last boss took
+              to die — and sizes the next one. Five friends or fifty, the fight lasts
+              roughly the week.</p>
+          </li>
+          <li>
+            <h3><span class="glyph">◈</span> Valor for everyone</h3>
+            <p>Damage-weighted, with a floor just for showing up — and paid even when
+              the boss flees. Spend it on consumables in the shop. Trophies can only be
+              won from bosses, never bought.</p>
+          </li>
+          <li>
+            <h3>Dice in the tavern</h3>
+            <p>Death-roll a friend for a stake, or play 7s against a house that burns
+              every coin it wins. Player-to-player games are zero-sum, so the economy
+              stays honest.</p>
+          </li>
+          <li>
+            <h3>One quiet channel</h3>
+            <p>The boss lives as exactly one message that edits in place — never
+              buried, never spamming. Everything episodic — kills, escapes, enrage
+              warnings — goes to a separate social channel.</p>
+          </li>
+          <li>
+            <h3>Nothing to buy, ever</h3>
+            <p>Valor is never purchasable with money and never cashes out. No premium
+              tier, no ads, no pay-to-win. The only way to get stronger is to show up
+              and swing.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section mascot" aria-labelledby="mascot-title">
+      <div class="wrap">
+        <img src="assets/img/ghost-king.svg" alt="The Ghost King: a small round ghost wearing a gold three-pointed crown, smiling.">
+        <div>
+          <h2 id="mascot-title">Meet the Ghost King</h2>
+          <p>The crowned spectre haunting this page is worldboss's mascot —
+            spokesghost, tutorial hand, and occasional stand-in. He isn't one of the
+            twelve bosses in the bag; he just introduces them.</p>
+          <blockquote>
+            <p>“I don't fight. I <em>present</em>. There's a difference, and the
+              difference is the crown.”</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust" aria-labelledby="trust-title">
+      <div class="wrap">
+        <h2 id="trust-title">Your chat is none of its business</h2>
+        <p>worldboss runs entirely on Discord's HTTP interactions — it has no gateway
+          connection, which means <strong>it cannot read your channels even in
+          principle</strong>. It sees only the slash commands you send it, and stores
+          only the game: charges, damage, loot, Valor. Read the
+          <a href="privacy.html">privacy policy</a> — it's short, because there isn't
+          much to tell.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 zandoh · worldboss is a hobby project and is not affiliated with Discord Inc.</p>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="https://github.com/zandoh/worldboss-public">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
