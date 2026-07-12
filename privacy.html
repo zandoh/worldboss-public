@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — worldboss</title>
+  <meta name="description" content="What the worldboss Discord bot receives, what it stores, and what it can never see.">
+  <meta name="theme-color" content="#14121f">
+  <link rel="icon" href="assets/img/ghost-king.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/img/ghost-king.svg" alt="" aria-hidden="true">
+        worldboss
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="https://github.com/zandoh/worldboss-public">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap legal">
+    <h1>Privacy Policy</h1>
+    <p class="effective">Effective July 11, 2026</p>
+
+    <p>This policy describes what the <strong>worldboss</strong> Discord bot
+      (“worldboss”, “the bot”, “we”) receives, what it stores, and what it can never
+      see. It applies to the bot and to this website. The short version: worldboss
+      stores the game and nothing else, and it is architecturally unable to read
+      your conversations.</p>
+
+    <h2>What worldboss receives</h2>
+    <p>worldboss uses Discord's HTTP interactions. Discord sends the bot a signed
+      payload only when someone uses one of its slash commands or buttons. Each
+      payload includes:</p>
+    <ul>
+      <li>Your <strong>Discord user ID</strong> and username</li>
+      <li>The <strong>server (guild) ID</strong> and the channel the command was used in</li>
+      <li>The <strong>command and its options</strong> (for example, a wager amount)</li>
+    </ul>
+
+    <h2>What worldboss cannot see</h2>
+    <p>The bot has no gateway (websocket) connection to Discord, so it is never sent
+      channel messages. This is not a policy choice that could quietly change — it is
+      how the bot is built. worldboss cannot read your chat, your DMs, your voice
+      activity, or your presence. It also never receives your email address, real
+      name, or payment information; there is nothing to buy.</p>
+
+    <h2>What worldboss stores</h2>
+    <p>To run the game, worldboss keeps per-server game state keyed to Discord IDs:</p>
+    <ul>
+      <li>Server configuration set by an admin: the two game channels, timezone, and
+        weekly reset time</li>
+      <li>Fight state: boss HP, your attack charges, and damage you have dealt</li>
+      <li>Economy state: your Valor balance and its ledger, inventory, trophies, and
+        dice-game results</li>
+      <li>Archives of finished weeks (kill and escape records, damage ladders)</li>
+    </ul>
+    <p>All of this is scoped to the server it happened in. Data is stored on
+      Cloudflare's infrastructure (Durable Objects, D1, and R2), which is the only
+      third party involved besides Discord itself. Periodic backups are kept for
+      disaster recovery and are rotated out over time.</p>
+
+    <h2>How data is used</h2>
+    <p>To run the game. That is the whole list. worldboss does not sell data, share
+      it with third parties beyond the infrastructure named above, use it for
+      advertising, or use it to train anything.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Game state is kept while the bot is installed in a server so that long-running
+      systems (weekly boss sizing, trophies, the Valor ledger) work. If you want your
+      data removed — as a player or as a server admin — open an issue on the
+      <a href="https://github.com/zandoh/worldboss-public/issues">GitHub repository</a>
+      with the relevant Discord user ID or server ID, and it will be deleted from live
+      storage, with backups aging out on their normal rotation.</p>
+
+    <h2>Children</h2>
+    <p>worldboss is available only through Discord and is intended for users who meet
+      Discord's minimum age requirement (13, or higher where local law requires). It
+      is not directed at children, and we do not knowingly collect data from them.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be posted at this address with an
+      updated effective date. Meaningful changes will be called out in the project's
+      release notes.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or requests: open an issue on the
+      <a href="https://github.com/zandoh/worldboss-public/issues">GitHub repository</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 zandoh · worldboss is a hobby project and is not affiliated with Discord Inc.</p>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="https://github.com/zandoh/worldboss-public">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
