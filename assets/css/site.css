@@ -338,38 +338,60 @@ a:hover { color: var(--bone); }
   margin-bottom: 2.5rem;
 }
 
-/* the week — a real sequence, so it gets real day markers */
+/* stat band — the page's one saturated move, full-bleed on indigo */
 
-.week {
+.stats {
+  background:
+    radial-gradient(900px 420px at 85% -40%, rgb(126 91 220 / 0.35), transparent 64%),
+    #2b2554;
+  padding-block: 2.5rem;
+}
+.stats dl {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
+  grid-template-columns: repeat(4, auto);
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  margin: 0;
+}
+.stats dl > div { display: flex; flex-direction: column-reverse; }
+.stats dd {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2.25rem, 3.6vw, 3.25rem);
+  line-height: 1.1;
+  margin: 0;
+}
+.stats dt {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgb(234 230 242 / 0.64);
+  margin-top: 0.6rem;
+}
+
+/* the week — numbered rows, rule-parted; a real sequence earns real numbers */
+
+.beats {
   margin: 0;
   padding: 0;
   list-style: none;
-  counter-reset: none;
 }
-.week li {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 1.25rem 1.25rem 1rem;
+.beats li {
+  display: grid;
+  grid-template-columns: minmax(4rem, 9rem) minmax(0, 24rem) minmax(0, 1fr);
+  gap: 1rem clamp(1.5rem, 4vw, 4.5rem);
+  align-items: baseline;
+  padding-block: 2rem;
 }
-.week .day {
-  display: inline-block;
+.beats li + li { border-top: 1px solid var(--line); }
+.beat-num {
   font-family: var(--mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--night);
-  background: var(--spectral);
-  border-radius: 4px;
-  padding: 0.15rem 0.5rem;
-  margin-bottom: 0.9rem;
+  font-size: 0.9rem;
+  color: var(--spectral);
 }
-.week li:last-child .day { background: var(--valor); }
-.week h3 { font-size: 1.35rem; }
-.week p { color: var(--mist); font-size: 0.95rem; margin: 0; }
+.beats h3 { font-size: 1.6rem; margin: 0; }
+.beats p { color: var(--mist); font-size: 0.98rem; margin: 0; max-width: 52ch; }
 
 /* features */
 
@@ -398,11 +420,38 @@ a:hover { color: var(--bone); }
   gap: clamp(1.5rem, 4vw, 3rem);
   align-items: center;
 }
-.mascot img {
+.mascot > .wrap > img {
   width: clamp(120px, 16vw, 180px);
   height: auto;
   animation: hover-bob 4s ease-in-out infinite;
 }
+.states {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem clamp(1rem, 2vw, 1.75rem);
+  margin: 2rem 0 0;
+  padding: 0;
+}
+.state {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+.state img {
+  width: clamp(56px, 6vw, 84px);
+  height: auto;
+  image-rendering: pixelated;
+}
+.state figcaption {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+.state.enraged figcaption { color: var(--hp); }
 @keyframes hover-bob {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-10px); }
@@ -472,12 +521,13 @@ a:hover { color: var(--bone); }
 
 @media (max-width: 56rem) {
   .hero .wrap { grid-template-columns: 1fr; }
-  .week { grid-template-columns: 1fr 1fr; }
+  .beats li { grid-template-columns: 1fr; gap: 0.5rem; }
   .features { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 36rem) {
-  .week, .features { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr; }
+  .stats dl { grid-template-columns: 1fr 1fr; justify-content: start; }
   .mascot .wrap { grid-template-columns: 1fr; justify-items: center; text-align: center; }
   .mascot blockquote { text-align: left; }
   .site-footer .wrap, .site-footer ul { justify-content: center; }

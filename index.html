@@ -88,39 +88,46 @@
       </div>
     </section>
 
+    <section class="stats" aria-label="worldboss, by the numbers">
+      <div class="wrap">
+        <dl>
+          <div><dt>Boss per week</dt><dd>1</dd></div>
+          <div><dt>To bring it down</dt><dd>168h</dd></div>
+          <div><dt>Of the server in the fight</dt><dd>100%</dd></div>
+          <div><dt>HP — sized by last week's fight</dt><dd>∞</dd></div>
+        </dl>
+      </div>
+    </section>
+
     <section id="the-week" class="section" aria-labelledby="week-title">
       <div class="wrap">
-        <h2 id="week-title">A week in the life</h2>
+        <h2 id="week-title">How a week goes</h2>
         <p class="kicker">Modeled on the weekly world bosses of classic MMOs: one boss
           per server, up for the week, rotating at your server's weekly reset.</p>
-        <ol class="week">
+        <ol class="beats">
           <li>
-            <span class="day">Tue 11:00</span>
-            <h3>The boss arrives</h3>
-            <p>At the weekly reset a boss is drawn from the bag — twelve at launch, no
-              repeats until you've seen them all. It's posted and pinned as a single
-              embed, sized by how long the last one took to die.</p>
+            <span class="beat-num" aria-hidden="true">01</span>
+            <h3>The Tuesday roll</h3>
+            <p>At your server's reset — Tuesday morning by default — a fresh boss is
+              drawn from the bag: twelve in rotation, no repeats until you've seen them
+              all, each sized by how long the last one took to die. It's posted and
+              pinned as a single living embed, and the fight is on.</p>
           </li>
           <li>
-            <span class="day">All week</span>
-            <h3>Everyone swings</h3>
-            <p>Charges accrue whether you're online or not: one every four hours,
-              banked up to four. Spend them with /attack whenever you're around. The
-              shared HP bar drops, and the art turns from calm to wounded to enraged.</p>
+            <span class="beat-num" aria-hidden="true">02</span>
+            <h3>One shared health bar</h3>
+            <p>Everyone attacks the same bar, whenever they happen to be around.
+              Charges accrue offline — one every four hours, banked up to four — so a
+              hundred casual swings count the same as one raider's grind. Lurkers
+              welcome. The art turns from calm to wounded to enraged as it drops.</p>
           </li>
           <li>
-            <span class="day">Any 2 a.m.</span>
-            <h3>It falls — or flees</h3>
-            <p>Kill it before reset and the server gets a kill card, two loot rolls per
-              fighter, and damage-weighted Valor. If reset arrives first — about one
-              week in five — it escapes with the loot, but every hit still banks Valor.</p>
-          </li>
-          <li>
-            <span class="day">Next Tue</span>
-            <h3>Rest &amp; rotate</h3>
-            <p>The channel rests until the next reset. Spend Valor in the shop, gamble
-              it in the tavern, and brace yourself: killing early makes next week's
-              boss bigger.</p>
+            <span class="beat-num" aria-hidden="true">03</span>
+            <h3>Loot or gloat</h3>
+            <p>Bring it down before reset and the server gets the kill card, two loot
+              rolls per fighter, and damage-weighted Valor. Run out the clock — about
+              one week in five — and the boss walks with the loot. Every hit still
+              banks Valor, but the Ghost King spends the rest week gloating.</p>
           </li>
         </ol>
       </div>
@@ -179,11 +186,21 @@
           <h2 id="mascot-title">Meet the Ghost King</h2>
           <p>The crowned spectre haunting this page is worldboss's mascot —
             spokesghost, tutorial hand, and occasional stand-in. He isn't one of the
-            twelve bosses in the bag; he just introduces them.</p>
+            twelve bosses in the bag; he just presents them, and his face follows the
+            week: watching between fights, calling the spawn, burning red through the
+            enrage window, crown slipping when your server lands the kill — and
+            gloating clean through the rest week when it doesn't.</p>
           <blockquote>
             <p>“I don't fight. I <em>present</em>. There's a difference, and the
               difference is the crown.”</p>
           </blockquote>
+          <div class="states">
+            <figure class="state"><img src="assets/img/emotes/wb-watch-128.png" alt="The Ghost King watching, expression neutral"><figcaption>Watch</figcaption></figure>
+            <figure class="state"><img src="assets/img/emotes/wb-spawn-128.png" alt="The Ghost King announcing a spawn, mouth open"><figcaption>Spawn</figcaption></figure>
+            <figure class="state enraged"><img src="assets/img/emotes/wb-enrage-128.png" alt="The Ghost King enraged, eyes red"><figcaption>Enrage</figcaption></figure>
+            <figure class="state"><img src="assets/img/emotes/wb-defeated-128.png" alt="The Ghost King defeated, crown slipping"><figcaption>Defeated</figcaption></figure>
+            <figure class="state"><img src="assets/img/emotes/wb-gloat-128.png" alt="The Ghost King gloating, grinning"><figcaption>Gloat</figcaption></figure>
+          </div>
         </div>
       </div>
     </section>
